@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dotenv-gaps"
+dynamic = ["version"]
+description = "Compare dotenv files against a template without printing their values."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+keywords = ["dotenv", "configuration", "cli", "ci"]
+
+[project.urls]
+Repository = "https://github.com/Khushav1512/dotenv-gaps"
+Issues = "https://github.com/Khushav1512/dotenv-gaps/issues"
+
+[project.scripts]
+dotenv-gaps = "dotenv_gaps:main"
+
+[tool.setuptools]
+py-modules = ["dotenv_gaps"]
+
+[tool.setuptools.dynamic]
+version = {attr = "dotenv_gaps.__version__"}
